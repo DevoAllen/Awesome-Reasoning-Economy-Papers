@@ -82,6 +82,7 @@
 - [DeepSeek-Prover: Advancing Theorem Proving in LLMs through Large-Scale Synthetic Data](https://arxiv.org/abs/2405.14333)
 - [Qwen2.5-Math Technical Report: Toward Mathematical Expert Model via Self-Improvement](https://arxiv.org/abs/2409.12122)
 - [Improve Mathematical Reasoning in Language Models by Automated Process Supervision](https://arxiv.org/abs/2406.06592)
+- [EntroPIC: Towards Stable Long-Term Training of LLMs via Entropy Stabilization with Proportional-Integral Control](https://arxiv.org/abs/2511.15248)
 
 #### 1.2 &nbsp;Test-time Methods for Reasoning LLMs
 
@@ -208,6 +209,7 @@
 - [LightThinker: Thinking Step-by-Step Compression](https://arxiv.org/abs/2502.15589)
 - [Token Assorted: Mixing Latent and Text Tokens for Improved Language Model Reasoning](https://arxiv.org/abs/2502.03275)
 - [Think Before Recommend: Unleashing the Latent Reasoning Power for Sequential Recommendation](https://arxiv.org/abs/2503.22675)
+- [Think Consistently, Reason Efficiently: Energy-Based Calibration for Implicit Chain-of-Thought](https://arxiv.org/abs/2511.07124)
 
 #### 3.3 &nbsp;&nbsp; Architecture
 ##### 3.3.1 &nbsp;&nbsp; System-1 and System-2 Cooperation
